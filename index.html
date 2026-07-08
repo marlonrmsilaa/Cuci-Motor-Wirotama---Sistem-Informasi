@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cuci Motor Wirotama - Sistem Informasi</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="topbar">
+        <div class="brand">
+          <svg class="drop" viewBox="0 0 24 24" fill="none">
+            <path
+              d="M12 2C12 2 5 11.5 5 15.5C5 19.6 8.4 23 12 23C15.6 23 19 19.6 19 15.5C19 11.5 12 2 12 2Z"
+              fill="#7FD1C9"
+              stroke="#fff"
+              stroke-width="1"
+            />
+          </svg>
+          <div>
+            <h1>Cuci Motor Wirotama</h1>
+            <span>Sistem Pencatatan &amp; Laporan</span>
+          </div>
+        </div>
+        <div class="who hidden" id="whoBox">
+          <span><b id="whoName"></b> &middot; <span id="whoRole"></span></span>
+          <button class="btn-ghost" onclick="logout()">Keluar</button>
+        </div>
+      </div>
+
+      <div class="tabs hidden" id="tabBar"></div>
+      <div class="content" id="content"></div>
+    </div>
+
+    <div id="toastHost"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
